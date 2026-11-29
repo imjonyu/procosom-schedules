@@ -20,6 +20,13 @@ UID:d7b8950d37dcb13bf761ea36e84f251d
 URL:http://www.procosom.com/feuille-pointage.php?match=8058
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261202T002500Z
+SUMMARY:Séries: A: Mouettes c. Barking Dogs
+UID:1d888d5480c360d320b904965eec6d4c
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8248
 DURATION:PT1H
 LOCATION:CVM-Pal
@@ -72,13 +79,6 @@ DTSTART:20260826T000500Z
 SUMMARY:A: Chums de Palettes - 4 c. Barking Dogs - 2
 UID:60b1ebc4efcadba728d3f5f0f13d2c7b
 URL:http://www.procosom.com/feuille-pointage.php?match=7988
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Quad-#1
-DTSTART:20261202T002500Z
-SUMMARY:Séries: A: Mouettes c. Barking Dogs
-UID:5acd519f022fb6a75733ffb152e886d4
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8023

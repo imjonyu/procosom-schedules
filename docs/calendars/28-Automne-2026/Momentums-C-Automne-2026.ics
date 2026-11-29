@@ -74,6 +74,13 @@ UID:5aa76a50319c4bc291813e40715f1c8d
 URL:http://www.procosom.com/feuille-pointage.php?match=8193
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261202T012500Z
+SUMMARY:Séries: C: Ballebuzards c. Momentums
+UID:b8954c3f2b4947523693b7c3956effd3
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8067
 DURATION:PT1H
 LOCATION:CVM-Pal
@@ -99,13 +106,6 @@ DTSTART:20261015T012500Z
 SUMMARY:C: Goats - 5 c. Momentums - 4
 UID:6b4c9637119997bfa5fe607a55c3c274
 URL:http://www.procosom.com/feuille-pointage.php?match=8141
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Quad-#1
-DTSTART:20261202T012500Z
-SUMMARY:Séries: C: Ballebuzards c. Momentums
-UID:a8f9e0f0185934f500e235101cc6e1b1
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8225

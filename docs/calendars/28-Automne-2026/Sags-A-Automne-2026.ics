@@ -11,13 +11,6 @@ UID:678c739c1c2037d050091f8568dd9ca8
 URL:http://www.procosom.com/feuille-pointage.php?match=8161
 END:VEVENT
 BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Pal
-DTSTART:20261202T002500Z
-SUMMARY:Séries: A: Sags c. Chums de Palettes
-UID:1dd29d102d7cb917ea0929e65772af44
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8033
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -52,6 +45,13 @@ DTSTART:20260903T002500Z
 SUMMARY:A: Golden Kales - 10 c. Sags - 2
 UID:ec8afde54a8990fe8c43ddd315f33b7b
 URL:http://www.procosom.com/feuille-pointage.php?match=8013
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261202T002500Z
+SUMMARY:Séries: A: Sags c. Chums de Palettes
+UID:34fe991d660479eb606055f8a9b7c909
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8057
