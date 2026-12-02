@@ -74,11 +74,13 @@ UID:5aa76a50319c4bc291813e40715f1c8d
 URL:http://www.procosom.com/feuille-pointage.php?match=8193
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8276
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261202T012500Z
-SUMMARY:Séries: C: Ballebuzards c. Momentums
+SUMMARY:Séries: C: Ballebuzards - 5 c. Momentums - 1
 UID:b8954c3f2b4947523693b7c3956effd3
+URL:http://www.procosom.com/feuille-pointage.php?match=8276
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8067

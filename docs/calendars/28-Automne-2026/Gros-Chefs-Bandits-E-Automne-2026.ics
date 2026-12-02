@@ -2,6 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261209T022500Z
+SUMMARY:Séries: E: Grouin Grouin c. Gros Chefs Bandits
+UID:46afdd75a0e71835ded37aa2c1b7b03c
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8056
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -83,11 +90,13 @@ UID:b561d8c343d59329d0153b7879390ab0
 URL:http://www.procosom.com/feuille-pointage.php?match=8266
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8279
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261202T022500Z
-SUMMARY:Séries: E: Cougars c. Gros Chefs Bandits
+SUMMARY:Séries: E: Cougars - 5 c. Gros Chefs Bandits - 6
 UID:84cff0bd4a965cec5f827101422f6e63
+URL:http://www.procosom.com/feuille-pointage.php?match=8279
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8028

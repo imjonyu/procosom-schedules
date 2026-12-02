@@ -83,11 +83,13 @@ UID:6aef144618f8457fd57fa9cb610bf383
 URL:http://www.procosom.com/feuille-pointage.php?match=8155
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8279
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261202T022500Z
-SUMMARY:Séries: E: Cougars c. Gros Chefs Bandits
+SUMMARY:Séries: E: Cougars - 5 c. Gros Chefs Bandits - 6
 UID:84cff0bd4a965cec5f827101422f6e63
+URL:http://www.procosom.com/feuille-pointage.php?match=8279
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8028

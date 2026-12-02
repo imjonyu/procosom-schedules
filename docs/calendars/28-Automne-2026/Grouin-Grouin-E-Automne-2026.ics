@@ -2,6 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261209T022500Z
+SUMMARY:Séries: E: Grouin Grouin c. Gros Chefs Bandits
+UID:46afdd75a0e71835ded37aa2c1b7b03c
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8139
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
