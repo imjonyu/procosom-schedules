@@ -56,11 +56,13 @@ UID:ac4aba1e0786b80f224bb44a400f6648
 URL:http://www.procosom.com/feuille-pointage.php?match=8065
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8287
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261203T032500Z
-SUMMARY:Séries: D: Wolfpack c. Möder de Jötunn
+SUMMARY:Séries: D: Wolfpack - 5 c. Möder de Jötunn - 6
 UID:7598c0f7f7666518beb12d44ff4d5e97
+URL:http://www.procosom.com/feuille-pointage.php?match=8287
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8105

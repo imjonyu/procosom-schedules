@@ -38,6 +38,13 @@ UID:5158aab22b7dfaabfaf3287d558d4f0c
 URL:http://www.procosom.com/feuille-pointage.php?match=8189
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261210T022500Z
+SUMMARY:Séries: D: Trappeurs c. Möder de Jötunn
+UID:73456aa4ab9f373e76dc0fd2f8c50cfb
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8038
 DURATION:PT1H
 LOCATION:CVM-Pal

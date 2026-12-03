@@ -47,6 +47,13 @@ UID:a4a0fa90423e414c3e51c6cdc757c51e
 URL:http://www.procosom.com/feuille-pointage.php?match=8187
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261210T022500Z
+SUMMARY:Séries: D: Trappeurs c. Möder de Jötunn
+UID:73456aa4ab9f373e76dc0fd2f8c50cfb
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8251
 DURATION:PT1H
 LOCATION:CVM-Pal
@@ -56,11 +63,13 @@ UID:c627234571ca0a2142b24855da803bb3
 URL:http://www.procosom.com/feuille-pointage.php?match=8251
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8287
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261203T032500Z
-SUMMARY:Séries: D: Wolfpack c. Möder de Jötunn
+SUMMARY:Séries: D: Wolfpack - 5 c. Möder de Jötunn - 6
 UID:7598c0f7f7666518beb12d44ff4d5e97
+URL:http://www.procosom.com/feuille-pointage.php?match=8287
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8004

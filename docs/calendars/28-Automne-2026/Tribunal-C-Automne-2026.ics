@@ -74,11 +74,13 @@ UID:7597d0c41bad9ebee43ba87b865f9281
 URL:http://www.procosom.com/feuille-pointage.php?match=8225
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8283
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261203T012500Z
-SUMMARY:Séries: C: Tribunal c. Jagrbombs
+SUMMARY:Séries: C: Tribunal - 6 c. Jagrbombs - 3
 UID:395666a95827e4afca2071260d0664b4
+URL:http://www.procosom.com/feuille-pointage.php?match=8283
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8183
@@ -115,5 +117,12 @@ DTSTART:20260911T002500Z
 SUMMARY:C: Evil Sticks - 5 c. Tribunal - 1
 UID:78ef35c5a0dbb1d8c7f4584c2fc345d5
 URL:http://www.procosom.com/feuille-pointage.php?match=8041
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261204T022500Z
+SUMMARY:Séries: C: Gros Matous c. Tribunal
+UID:5753e69747c313ac004c83088b31ff53
 END:VEVENT
 END:VCALENDAR

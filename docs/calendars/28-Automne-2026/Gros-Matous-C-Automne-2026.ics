@@ -109,4 +109,11 @@ SUMMARY:C: Gros Matous - 3 c. Tribunal - 6
 UID:61b40e695f2c3ef0763eff47bdf1e02e
 URL:http://www.procosom.com/feuille-pointage.php?match=8097
 END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261204T022500Z
+SUMMARY:Séries: C: Gros Matous c. Tribunal
+UID:5753e69747c313ac004c83088b31ff53
+END:VEVENT
 END:VCALENDAR

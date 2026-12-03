@@ -20,6 +20,13 @@ UID:ae12fd0ff874cef215edb10624cf2d00
 URL:http://www.procosom.com/feuille-pointage.php?match=8081
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261210T012500Z
+SUMMARY:Séries: B: Achigans c. Golden Kales HC
+UID:6ab6ca18426de00a0bb3dac091358094
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8124
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -47,11 +54,13 @@ UID:08c7d84749bd44916889325caf42be33
 URL:http://www.procosom.com/feuille-pointage.php?match=8103
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8282
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261203T002500Z
-SUMMARY:Séries: B: Golden Kales HC c. TDC Sélections
+SUMMARY:Séries: B: Golden Kales HC - 7 c. TDC Sélections - 4
 UID:3b9358fe88be38c0a5361fff4f8c14ca
+URL:http://www.procosom.com/feuille-pointage.php?match=8282
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8166

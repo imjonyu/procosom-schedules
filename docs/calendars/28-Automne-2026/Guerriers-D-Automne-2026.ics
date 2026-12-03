@@ -83,11 +83,13 @@ UID:80ca150aee8f0d59afd61c63570b2195
 URL:http://www.procosom.com/feuille-pointage.php?match=8154
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8281
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261202T032500Z
-SUMMARY:Séries: D: P'tite Ékip c. Guerriers
+SUMMARY:Séries: D: P'tite Ékip - 6 c. Guerriers - 5
 UID:2fcfe83285ba7a8571d7b5f616f10ddd
+URL:http://www.procosom.com/feuille-pointage.php?match=8281
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8050

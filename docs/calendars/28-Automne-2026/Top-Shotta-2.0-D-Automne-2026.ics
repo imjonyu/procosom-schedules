@@ -29,6 +29,13 @@ UID:2c50fd186b7d97c21e8e00194ab602dd
 URL:http://www.procosom.com/feuille-pointage.php?match=8228
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261204T002500Z
+SUMMARY:Séries: D: Punished c. Top Shotta 2.0
+UID:9b61619f106bbfdb6e94da20865e29fa
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8105
 DURATION:PT1H
 LOCATION:CVM-Pal
@@ -92,11 +99,13 @@ UID:477e624e57e588bf6c7f21810739abda
 URL:http://www.procosom.com/feuille-pointage.php?match=7989
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8288
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261203T032500Z
-SUMMARY:Séries: D: Top Shotta 2.0 c. LumberJack
+SUMMARY:Séries: D: Top Shotta 2.0 - 10 c. LumberJack - 0
 UID:bfb87d7b3a5199d24de994d5a0e13a7e
+URL:http://www.procosom.com/feuille-pointage.php?match=8288
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8045

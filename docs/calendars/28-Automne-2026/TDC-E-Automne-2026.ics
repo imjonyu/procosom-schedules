@@ -103,9 +103,18 @@ END:VEVENT
 BEGIN:VEVENT
 DURATION:PT1H
 LOCATION:CVM-Pal
+DTSTART:20261204T032500Z
+SUMMARY:Séries: E: Takoyaki c. TDC
+UID:ea63a8403d703a0d1f9f5f04c62ec253
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8284
+DURATION:PT1H
+LOCATION:CVM-Pal
 DTSTART:20261203T012500Z
-SUMMARY:Séries: E: Punks de l'Enfer c. TDC
+SUMMARY:Séries: E: Punks de l'Enfer - 6 c. TDC - 7
 UID:a18b68c9645a3935821d082dbbcb53d1
+URL:http://www.procosom.com/feuille-pointage.php?match=8284
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8098

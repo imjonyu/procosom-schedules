@@ -47,11 +47,13 @@ UID:47df4a7426ec0590926c5e9b43be020c
 URL:http://www.procosom.com/feuille-pointage.php?match=8242
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8282
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261203T002500Z
-SUMMARY:Séries: B: Golden Kales HC c. TDC Sélections
+SUMMARY:Séries: B: Golden Kales HC - 7 c. TDC Sélections - 4
 UID:3b9358fe88be38c0a5361fff4f8c14ca
+URL:http://www.procosom.com/feuille-pointage.php?match=8282
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8018
