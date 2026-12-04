@@ -101,11 +101,13 @@ UID:408b6763053612e3f1cbb34e6301beeb
 URL:http://www.procosom.com/feuille-pointage.php?match=8131
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8294
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261204T032500Z
-SUMMARY:Séries: E: Black Mad Squirrels c. Habsurdes
+SUMMARY:Séries: E: Black Mad Squirrels - 7 c. Habsurdes - 3
 UID:0ba2413692490d0a257ed99094f30459
+URL:http://www.procosom.com/feuille-pointage.php?match=8294
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8123

@@ -56,11 +56,13 @@ UID:3fe4dd85dc9e085208b9c735da329902
 URL:http://www.procosom.com/feuille-pointage.php?match=8132
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8294
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261204T032500Z
-SUMMARY:Séries: E: Black Mad Squirrels c. Habsurdes
+SUMMARY:Séries: E: Black Mad Squirrels - 7 c. Habsurdes - 3
 UID:0ba2413692490d0a257ed99094f30459
+URL:http://www.procosom.com/feuille-pointage.php?match=8294
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8019
@@ -88,6 +90,13 @@ DTSTART:20261008T022500Z
 SUMMARY:E: Black Mad Squirrels - 4 c. Habsurdes - 4
 UID:83ddc4f1260fc345145bdf03c2866f39
 URL:http://www.procosom.com/feuille-pointage.php?match=8123
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261210T032500Z
+SUMMARY:Séries: E: TDC c. Black Mad Squirrels
+UID:506588e5746972fc26a61f7070dcda15
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8165

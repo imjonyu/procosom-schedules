@@ -119,10 +119,12 @@ UID:78ef35c5a0dbb1d8c7f4584c2fc345d5
 URL:http://www.procosom.com/feuille-pointage.php?match=8041
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8293
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261204T022500Z
-SUMMARY:Séries: C: Gros Matous c. Tribunal
+SUMMARY:Séries: C: Gros Matous - 7 c. Tribunal - 3
 UID:5753e69747c313ac004c83088b31ff53
+URL:http://www.procosom.com/feuille-pointage.php?match=8293
 END:VEVENT
 END:VCALENDAR

@@ -20,11 +20,13 @@ UID:442f94dec86cabfffe744e7f163e3ce7
 URL:http://www.procosom.com/feuille-pointage.php?match=8168
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8291
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261204T012500Z
-SUMMARY:Séries: A: Jeunes Professionnels c. TTC Club
+SUMMARY:Séries: A: Jeunes Professionnels - 6 c. TTC Club - 5
 UID:25d97c58107763cea71facb4b1b2e807
+URL:http://www.procosom.com/feuille-pointage.php?match=8291
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8223
@@ -52,6 +54,13 @@ DTSTART:20261127T002500Z
 SUMMARY:A: Jeunes Professionnels - 10 c. Chums de Palettes - 4
 UID:02754e9000db0dda0f8ed257f6fb13fa
 URL:http://www.procosom.com/feuille-pointage.php?match=8268
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261210T002500Z
+SUMMARY:Séries: A: Golden Kales c. Jeunes Professionnels
+UID:d0d3569fe51840762c786df84e28d15d
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8209

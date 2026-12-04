@@ -101,11 +101,20 @@ UID:c1d2cd631114987952fbdb78489bb9b0
 URL:http://www.procosom.com/feuille-pointage.php?match=8063
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8295
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261204T032500Z
-SUMMARY:Séries: E: Takoyaki c. TDC
+SUMMARY:Séries: E: Takoyaki - 5 c. TDC - 6
 UID:ea63a8403d703a0d1f9f5f04c62ec253
+URL:http://www.procosom.com/feuille-pointage.php?match=8295
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261210T032500Z
+SUMMARY:Séries: E: TDC c. Black Mad Squirrels
+UID:506588e5746972fc26a61f7070dcda15
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8284

@@ -67,9 +67,18 @@ END:VEVENT
 BEGIN:VEVENT
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
+DTSTART:20261210T002500Z
+SUMMARY:Séries: A: Golden Kales c. Jeunes Professionnels
+UID:d0d3569fe51840762c786df84e28d15d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8290
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
 DTSTART:20261204T012500Z
-SUMMARY:Séries: A: Mighty Ducks c. Golden Kales
+SUMMARY:Séries: A: Mighty Ducks - 0 c. Golden Kales - 6
 UID:19fcce2cb85843503f6fa573333c82d5
+URL:http://www.procosom.com/feuille-pointage.php?match=8290
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8042

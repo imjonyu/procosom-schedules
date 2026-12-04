@@ -74,6 +74,13 @@ UID:9d3bcdcb4bdab6194b9d10af1f3fb49f
 URL:http://www.procosom.com/feuille-pointage.php?match=8265
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261211T012500Z
+SUMMARY:Séries: C: Gros Matous c. Goats
+UID:cffff26f8c8093535e53f37c32a90af8
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8125
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -110,10 +117,12 @@ UID:61b40e695f2c3ef0763eff47bdf1e02e
 URL:http://www.procosom.com/feuille-pointage.php?match=8097
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8293
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261204T022500Z
-SUMMARY:Séries: C: Gros Matous c. Tribunal
+SUMMARY:Séries: C: Gros Matous - 7 c. Tribunal - 3
 UID:5753e69747c313ac004c83088b31ff53
+URL:http://www.procosom.com/feuille-pointage.php?match=8293
 END:VEVENT
 END:VCALENDAR

@@ -29,11 +29,13 @@ UID:2c50fd186b7d97c21e8e00194ab602dd
 URL:http://www.procosom.com/feuille-pointage.php?match=8228
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8289
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261204T002500Z
-SUMMARY:Séries: D: Punished c. Top Shotta 2.0
+SUMMARY:Séries: D: Punished - 2 c. Top Shotta 2.0 - 6
 UID:9b61619f106bbfdb6e94da20865e29fa
+URL:http://www.procosom.com/feuille-pointage.php?match=8289
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8105
