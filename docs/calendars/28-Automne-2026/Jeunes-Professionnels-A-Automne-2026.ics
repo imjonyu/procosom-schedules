@@ -2,6 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261210T002500Z
+SUMMARY:Séries: A: Golden Kales c. Jeunes Professionnels
+UID:152a4aa9ed9fda69907bea978798db09
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8145
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -54,13 +61,6 @@ DTSTART:20261127T002500Z
 SUMMARY:A: Jeunes Professionnels - 10 c. Chums de Palettes - 4
 UID:02754e9000db0dda0f8ed257f6fb13fa
 URL:http://www.procosom.com/feuille-pointage.php?match=8268
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Quad-#1
-DTSTART:20261210T002500Z
-SUMMARY:Séries: A: Golden Kales c. Jeunes Professionnels
-UID:d0d3569fe51840762c786df84e28d15d
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8209

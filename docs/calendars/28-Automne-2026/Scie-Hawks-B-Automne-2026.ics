@@ -2,6 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261210T012500Z
+SUMMARY:Séries: B: Scie-Hawks c. Chuck Norris
+UID:7d448138e1cad6006b9c75f2eb3b2ae5
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8149
 DURATION:PT1H
 LOCATION:CVM-Pal
@@ -83,11 +90,13 @@ UID:f8d8083cab07bac5d177fe0a330cfa88
 URL:http://www.procosom.com/feuille-pointage.php?match=8018
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8286
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261203T022500Z
-SUMMARY:Séries: B: Scie-Hawks c. Front de Libération du Cosom
+SUMMARY:Séries: B: Scie-Hawks - 10 c. Front de Libération du Cosom - 0
 UID:1be83712e370cb7a4ecaad7954549eac
+URL:http://www.procosom.com/feuille-pointage.php?match=8286
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=7987

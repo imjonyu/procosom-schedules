@@ -2,6 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261210T002500Z
+SUMMARY:Séries: A: Golden Kales c. Jeunes Professionnels
+UID:152a4aa9ed9fda69907bea978798db09
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8013
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -63,13 +70,6 @@ DTSTART:20260827T232500Z
 SUMMARY:A: TTC Club - 4 c. Golden Kales - 0
 UID:8fee6cb50df447c537a69d8e19c80300
 URL:http://www.procosom.com/feuille-pointage.php?match=7999
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Quad-#1
-DTSTART:20261210T002500Z
-SUMMARY:Séries: A: Golden Kales c. Jeunes Professionnels
-UID:d0d3569fe51840762c786df84e28d15d
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8290

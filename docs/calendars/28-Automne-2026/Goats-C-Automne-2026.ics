@@ -65,6 +65,13 @@ UID:c02cbc6112ebf1c8311a5fcb17158927
 URL:http://www.procosom.com/feuille-pointage.php?match=8027
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261211T012500Z
+SUMMARY:Séries: C: Gros Matous c. Goats
+UID:59fcbbac3988b3f8c3b98b82b631b4b9
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8170
 DURATION:PT1H
 LOCATION:CVM-Pal
@@ -81,13 +88,6 @@ DTSTART:20261204T022500Z
 SUMMARY:Séries: C: Goats - 4 c. Evil Sticks - 3
 UID:7cbaa064963ee40a23a0cc3eaa72a387
 URL:http://www.procosom.com/feuille-pointage.php?match=8292
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Quad-#1
-DTSTART:20261211T012500Z
-SUMMARY:Séries: C: Gros Matous c. Goats
-UID:cffff26f8c8093535e53f37c32a90af8
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8010

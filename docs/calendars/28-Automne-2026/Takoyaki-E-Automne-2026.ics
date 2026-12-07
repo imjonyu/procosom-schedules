@@ -47,6 +47,15 @@ UID:adadf7ba77831610ba50f61c2308ff4f
 URL:http://www.procosom.com/feuille-pointage.php?match=8192
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8295
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261204T032500Z
+SUMMARY:Séries: E: Takoyaki - 5 c. TDC - 6
+UID:e8751a133eabb96f3161e30a75971b0f
+URL:http://www.procosom.com/feuille-pointage.php?match=8295
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8150
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -90,15 +99,6 @@ DTSTART:20261126T002500Z
 SUMMARY:E: Takoyaki - 8 c. Habsurdes - 5
 UID:fb00409afda90d91ae5b64bcfa2fdfda
 URL:http://www.procosom.com/feuille-pointage.php?match=8262
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8295
-DURATION:PT1H
-LOCATION:CVM-Pal
-DTSTART:20261204T032500Z
-SUMMARY:Séries: E: Takoyaki - 5 c. TDC - 6
-UID:ea63a8403d703a0d1f9f5f04c62ec253
-URL:http://www.procosom.com/feuille-pointage.php?match=8295
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8234
