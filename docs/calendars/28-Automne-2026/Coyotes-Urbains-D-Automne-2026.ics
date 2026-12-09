@@ -47,11 +47,13 @@ UID:a5d3375b93d2517d780b29e2058b61a8
 URL:http://www.procosom.com/feuille-pointage.php?match=8119
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8297
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261209T012500Z
-SUMMARY:Séries: D: Coyotes Urbains c. Tinderellas
+SUMMARY:Séries: D: Coyotes Urbains - 8 c. Tinderellas - 1
 UID:7a85c18aa3a008b72157e9775a061665
+URL:http://www.procosom.com/feuille-pointage.php?match=8297
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8076
@@ -106,6 +108,13 @@ DTSTART:20260916T232500Z
 SUMMARY:D: LumberJack - 4 c. Coyotes Urbains - 6
 UID:86d0431abb6e590dced93cb032ea4e0d
 URL:http://www.procosom.com/feuille-pointage.php?match=8052
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261210T022500Z
+SUMMARY:Séries: D: Coyotes Urbains c. P'tite Ékip
+UID:c911e3a70569e9ccfda78af0ba631875
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8095

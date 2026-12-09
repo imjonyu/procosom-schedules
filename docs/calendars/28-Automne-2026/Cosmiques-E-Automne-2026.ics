@@ -2,11 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8299
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261209T022500Z
-SUMMARY:Séries: E: Grainezky c. Cosmiques
+SUMMARY:Séries: E: Grainezky - 5 c. Cosmiques - 2
 UID:ae3b3eddfe3fd2f84a98e285c57acb1b
+URL:http://www.procosom.com/feuille-pointage.php?match=8299
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8077

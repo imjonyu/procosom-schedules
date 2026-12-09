@@ -56,11 +56,13 @@ UID:34fe991d660479eb606055f8a9b7c909
 URL:http://www.procosom.com/feuille-pointage.php?match=8275
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8296
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261209T002500Z
-SUMMARY:Séries: A: Mouettes c. Sags
+SUMMARY:Séries: A: Mouettes - 2 c. Sags - 5
 UID:60a66a787fc18d35830c0ae45252957f
+URL:http://www.procosom.com/feuille-pointage.php?match=8296
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8057

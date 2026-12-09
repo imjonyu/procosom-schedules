@@ -74,11 +74,13 @@ UID:5b3db5f0cfe015e79b2e2d7e465c21f7
 URL:http://www.procosom.com/feuille-pointage.php?match=8277
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8301
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261209T032500Z
-SUMMARY:Séries: C: CocoCrazys c. Présidents
+SUMMARY:Séries: C: CocoCrazys - 7 c. Présidents - 2
 UID:980e4dd68cb9cbcd6e1c3cf48d33b41d
+URL:http://www.procosom.com/feuille-pointage.php?match=8301
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8084

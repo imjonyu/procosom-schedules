@@ -20,6 +20,13 @@ UID:3e426ce61bfc5af517f0721813d672f8
 URL:http://www.procosom.com/feuille-pointage.php?match=7996
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261211T012500Z
+SUMMARY:Séries: C: CocoCrazys c. Ballebuzards
+UID:7223b43231a004ffc0e3f5d4e484a57e
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8174
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -47,11 +54,13 @@ UID:981c99ea3931b36dcdf7b9a6f4b565cd
 URL:http://www.procosom.com/feuille-pointage.php?match=8261
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8301
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261209T032500Z
-SUMMARY:Séries: C: CocoCrazys c. Présidents
+SUMMARY:Séries: C: CocoCrazys - 7 c. Présidents - 2
 UID:980e4dd68cb9cbcd6e1c3cf48d33b41d
+URL:http://www.procosom.com/feuille-pointage.php?match=8301
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8137

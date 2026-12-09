@@ -20,6 +20,13 @@ UID:10847f0d0bec502c40b9a93d2b240397
 URL:http://www.procosom.com/feuille-pointage.php?match=8015
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Pal
+DTSTART:20261211T012500Z
+SUMMARY:Séries: C: CocoCrazys c. Ballebuzards
+UID:7223b43231a004ffc0e3f5d4e484a57e
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8071
 DURATION:PT1H
 LOCATION:CVM-Pal

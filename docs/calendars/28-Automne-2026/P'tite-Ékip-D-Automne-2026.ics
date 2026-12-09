@@ -56,11 +56,13 @@ UID:2c4fc0a8048ba6a2cc42869eb3b57598
 URL:http://www.procosom.com/feuille-pointage.php?match=8102
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8298
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261209T012500Z
-SUMMARY:Séries: D: Sauce AC c. P'tite Ékip
+SUMMARY:Séries: D: Sauce AC - 4 c. P'tite Ékip - 5
 UID:d9c1264f922b3929e56e27d7cad29b8a
+URL:http://www.procosom.com/feuille-pointage.php?match=8298
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=7990
@@ -115,6 +117,13 @@ DTSTART:20260922T230500Z
 SUMMARY:D: Pylons - 8 c. P'tite Ékip - 4
 UID:0c78be8c8361caaebd57adacdad88043
 URL:http://www.procosom.com/feuille-pointage.php?match=8066
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261210T022500Z
+SUMMARY:Séries: D: Coyotes Urbains c. P'tite Ékip
+UID:c911e3a70569e9ccfda78af0ba631875
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8211
