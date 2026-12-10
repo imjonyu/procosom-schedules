@@ -4,9 +4,18 @@ PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
+DTSTART:20261217T032500Z
+SUMMARY:Séries: B: Golden Kales HC c. Scie-Hawks
+UID:c861b0ecbf68caefb8da05640ddb51f6
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8303
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
 DTSTART:20261210T012500Z
-SUMMARY:Séries: B: Scie-Hawks c. Chuck Norris
+SUMMARY:Séries: B: Scie-Hawks - 6 c. Chuck Norris - 3
 UID:7d448138e1cad6006b9c75f2eb3b2ae5
+URL:http://www.procosom.com/feuille-pointage.php?match=8303
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8149
@@ -16,6 +25,13 @@ DTSTART:20261016T012500Z
 SUMMARY:B: Scie-Hawks - 8 c. TDC Sélections - 10
 UID:35695dcd75d46d202885b522dec00708
 URL:http://www.procosom.com/feuille-pointage.php?match=8149
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261217T012500Z
+SUMMARY:Séries: B: Golden Kales HC c. Scie-Hawks
+UID:f59f1e6ada11397ee90e6ed3d1f9c20c
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8053
@@ -106,6 +122,13 @@ DTSTART:20260826T000500Z
 SUMMARY:B: Mêlés Noirs - 4 c. Scie-Hawks - 7
 UID:3ee0cee22c473e9dd0149f4b2c8d3205
 URL:http://www.procosom.com/feuille-pointage.php?match=7987
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261211T022500Z
+SUMMARY:Séries: B: Scie-Hawks c. Golden Kales HC
+UID:0bd07c561aa8878a42f784db63907691
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8208

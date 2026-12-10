@@ -11,11 +11,13 @@ UID:d4556ecaad82d9f9944293323d4d22a3
 URL:http://www.procosom.com/feuille-pointage.php?match=8000
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8303
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261210T012500Z
-SUMMARY:Séries: B: Scie-Hawks c. Chuck Norris
+SUMMARY:Séries: B: Scie-Hawks - 6 c. Chuck Norris - 3
 UID:7d448138e1cad6006b9c75f2eb3b2ae5
+URL:http://www.procosom.com/feuille-pointage.php?match=8303
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8232

@@ -56,11 +56,13 @@ UID:908314be666d37426c7533760c0f87b1
 URL:http://www.procosom.com/feuille-pointage.php?match=8176
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8307
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261210T032500Z
-SUMMARY:Séries: E: Grouin Grouin c. Grainezky
+SUMMARY:Séries: E: Grouin Grouin - 3 c. Grainezky - 4
 UID:66f91dfb48b271db5799e5b81ae910c5
+URL:http://www.procosom.com/feuille-pointage.php?match=8307
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8068

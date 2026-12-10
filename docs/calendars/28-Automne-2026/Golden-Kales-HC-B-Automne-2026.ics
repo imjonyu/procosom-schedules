@@ -21,10 +21,26 @@ URL:http://www.procosom.com/feuille-pointage.php?match=8081
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261217T032500Z
+SUMMARY:Séries: B: Golden Kales HC c. Scie-Hawks
+UID:c861b0ecbf68caefb8da05640ddb51f6
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261217T012500Z
+SUMMARY:Séries: B: Golden Kales HC c. Scie-Hawks
+UID:f59f1e6ada11397ee90e6ed3d1f9c20c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8304
+DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261210T012500Z
-SUMMARY:Séries: B: Achigans c. Golden Kales HC
+SUMMARY:Séries: B: Achigans - 3 c. Golden Kales HC - 4
 UID:6ab6ca18426de00a0bb3dac091358094
+URL:http://www.procosom.com/feuille-pointage.php?match=8304
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8124
@@ -115,6 +131,13 @@ DTSTART:20260902T232500Z
 SUMMARY:B: Golden Kales HC - 8 c. Mêlés Noirs - 4
 UID:9ba77d0eb7f78495c49a723af4c11f72
 URL:http://www.procosom.com/feuille-pointage.php?match=8012
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261211T022500Z
+SUMMARY:Séries: B: Scie-Hawks c. Golden Kales HC
+UID:0bd07c561aa8878a42f784db63907691
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8208

@@ -101,6 +101,13 @@ UID:1ba46ed3f5b1e8b456822c6c6acc8d6d
 URL:http://www.procosom.com/feuille-pointage.php?match=8182
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261217T002500Z
+SUMMARY:Séries: A: Jeunes Professionnels c. Sags
+UID:e9050e921c78183fb9f487ae968bf036
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=7985
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -119,6 +126,13 @@ UID:44d9e60843736d17dd1bf74b6ff977dd
 URL:http://www.procosom.com/feuille-pointage.php?match=8256
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261217T022500Z
+SUMMARY:Séries: A: Jeunes Professionnels c. Sags
+UID:55257217713ad1c6ff42e8e9ad797e85
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8203
 DURATION:PT1H
 LOCATION:CVM-Quad-#3
@@ -126,5 +140,12 @@ DTSTART:20261105T012500Z
 SUMMARY:A: Barking Dogs - 9 c. Sags - 3
 UID:f47d43adbf622b203d47248c7a3a00d6
 URL:http://www.procosom.com/feuille-pointage.php?match=8203
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261211T002500Z
+SUMMARY:Séries: A: Sags c. Jeunes Professionnels
+UID:841573015c0680cff232c18379de1673
 END:VEVENT
 END:VCALENDAR

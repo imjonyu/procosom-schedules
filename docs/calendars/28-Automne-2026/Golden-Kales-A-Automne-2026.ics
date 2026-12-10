@@ -2,11 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8302
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261210T002500Z
-SUMMARY:Séries: A: Golden Kales c. Jeunes Professionnels
+SUMMARY:Séries: A: Golden Kales - 3 c. Jeunes Professionnels - 7
 UID:152a4aa9ed9fda69907bea978798db09
+URL:http://www.procosom.com/feuille-pointage.php?match=8302
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8013

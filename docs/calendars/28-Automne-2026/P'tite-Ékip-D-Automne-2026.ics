@@ -119,11 +119,13 @@ UID:0c78be8c8361caaebd57adacdad88043
 URL:http://www.procosom.com/feuille-pointage.php?match=8066
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8305
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261210T022500Z
-SUMMARY:Séries: D: Coyotes Urbains c. P'tite Ékip
+SUMMARY:Séries: D: Coyotes Urbains - 5 c. P'tite Ékip - 3
 UID:c911e3a70569e9ccfda78af0ba631875
+URL:http://www.procosom.com/feuille-pointage.php?match=8305
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8211

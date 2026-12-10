@@ -110,11 +110,13 @@ UID:c1d2cd631114987952fbdb78489bb9b0
 URL:http://www.procosom.com/feuille-pointage.php?match=8063
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8308
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261210T032500Z
-SUMMARY:Séries: E: TDC c. Black Mad Squirrels
+SUMMARY:Séries: E: TDC - 2 c. Black Mad Squirrels - 3
 UID:506588e5746972fc26a61f7070dcda15
+URL:http://www.procosom.com/feuille-pointage.php?match=8308
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8284
