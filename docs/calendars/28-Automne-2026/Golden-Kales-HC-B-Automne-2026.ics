@@ -133,11 +133,13 @@ UID:9ba77d0eb7f78495c49a723af4c11f72
 URL:http://www.procosom.com/feuille-pointage.php?match=8012
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8312
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261211T022500Z
-SUMMARY:Séries: B: Scie-Hawks c. Golden Kales HC
-UID:0bd07c561aa8878a42f784db63907691
+SUMMARY:Séries: B: Scie-Hawks - 2 c. Golden Kales HC - 4
+UID:ca1d3a4ddbfb773152ce1b9cdb8d7fec
+URL:http://www.procosom.com/feuille-pointage.php?match=8312
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8208

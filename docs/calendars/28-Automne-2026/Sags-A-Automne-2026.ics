@@ -142,10 +142,12 @@ UID:f47d43adbf622b203d47248c7a3a00d6
 URL:http://www.procosom.com/feuille-pointage.php?match=8203
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8309
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261211T002500Z
-SUMMARY:Séries: A: Sags c. Jeunes Professionnels
+SUMMARY:Séries: A: Sags - 3 c. Jeunes Professionnels - 2
 UID:841573015c0680cff232c18379de1673
+URL:http://www.procosom.com/feuille-pointage.php?match=8309
 END:VEVENT
 END:VCALENDAR

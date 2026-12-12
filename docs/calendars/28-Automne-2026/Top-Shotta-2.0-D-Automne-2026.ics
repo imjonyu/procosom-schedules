@@ -38,6 +38,13 @@ UID:9b61619f106bbfdb6e94da20865e29fa
 URL:http://www.procosom.com/feuille-pointage.php?match=8289
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261218T032500Z
+SUMMARY:Séries: D: Top Shotta 2.0 c. Coyotes Urbains
+UID:7b520b2e6478f97da98807499a77d64f
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8105
 DURATION:PT1H
 LOCATION:CVM-Pal
@@ -45,6 +52,13 @@ DTSTART:20261002T002500Z
 SUMMARY:D: Wolfpack - 2 c. Top Shotta 2.0 - 5
 UID:39b2d5e290472677b5feda9d452cd87b
 URL:http://www.procosom.com/feuille-pointage.php?match=8105
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261216T002500Z
+SUMMARY:Séries: D: Coyotes Urbains c. Top Shotta 2.0
+UID:df442222178094e7772e77bd974e7c34
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8250
@@ -119,11 +133,13 @@ UID:d68ed39a2b239c98ffb4817a232da9ef
 URL:http://www.procosom.com/feuille-pointage.php?match=8045
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8313
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261211T022500Z
-SUMMARY:Séries: D: Möder de Jötunn c. Top Shotta 2.0
+SUMMARY:Séries: D: Möder de Jötunn - 5 c. Top Shotta 2.0 - 7
 UID:db39f24c0e1b4c5a87f9325b2e04d996
+URL:http://www.procosom.com/feuille-pointage.php?match=8313
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8073
@@ -133,5 +149,12 @@ DTSTART:20260923T232500Z
 SUMMARY:D: Sauce AC - 6 c. Top Shotta 2.0 - 5
 UID:b96a838086e733f0ea0bed377fe89a7f
 URL:http://www.procosom.com/feuille-pointage.php?match=8073
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261218T012500Z
+SUMMARY:Séries: D: Top Shotta 2.0 c. Coyotes Urbains
+UID:babaeb72b61153e9eda31a4328d48068
 END:VEVENT
 END:VCALENDAR

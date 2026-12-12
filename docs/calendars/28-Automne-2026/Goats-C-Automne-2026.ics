@@ -83,11 +83,13 @@ UID:7cbaa064963ee40a23a0cc3eaa72a387
 URL:http://www.procosom.com/feuille-pointage.php?match=8292
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8310
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261211T012500Z
-SUMMARY:Séries: C: Gros Matous c. Goats
+SUMMARY:Séries: C: Gros Matous - 8 c. Goats - 7
 UID:cffff26f8c8093535e53f37c32a90af8
+URL:http://www.procosom.com/feuille-pointage.php?match=8310
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8010

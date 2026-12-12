@@ -36,11 +36,13 @@ UID:88fdb400bb8755439cce6ad67dca6b25
 URL:http://www.procosom.com/feuille-pointage.php?match=8259
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8314
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261211T032500Z
-SUMMARY:Séries: E: Black Mad Squirrels c. Grainezky
+SUMMARY:Séries: E: Black Mad Squirrels - 1 c. Grainezky - 7
 UID:fd7c9a9364e938793858cca44c825441
+URL:http://www.procosom.com/feuille-pointage.php?match=8314
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8207

@@ -72,11 +72,13 @@ SUMMARY:Séries: A: Jeunes Professionnels c. Sags
 UID:e9050e921c78183fb9f487ae968bf036
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8309
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261211T002500Z
-SUMMARY:Séries: A: Sags c. Jeunes Professionnels
+SUMMARY:Séries: A: Sags - 3 c. Jeunes Professionnels - 2
 UID:841573015c0680cff232c18379de1673
+URL:http://www.procosom.com/feuille-pointage.php?match=8309
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8209

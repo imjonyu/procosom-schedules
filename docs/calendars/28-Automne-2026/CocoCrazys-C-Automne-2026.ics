@@ -20,11 +20,27 @@ UID:3e426ce61bfc5af517f0721813d672f8
 URL:http://www.procosom.com/feuille-pointage.php?match=7996
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8311
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261211T012500Z
-SUMMARY:Séries: C: CocoCrazys c. Ballebuzards
+SUMMARY:Séries: C: CocoCrazys - 4 c. Ballebuzards - 1
 UID:7223b43231a004ffc0e3f5d4e484a57e
+URL:http://www.procosom.com/feuille-pointage.php?match=8311
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261218T022500Z
+SUMMARY:Séries: C: CocoCrazys c. Gros Matous
+UID:afe6beabc62ec201dbb6f118f0f97bbf
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261216T022500Z
+SUMMARY:Séries: C: Gros Matous c. CocoCrazys
+UID:2c948b54e32a9c24106cd663644f3211
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8174
@@ -79,6 +95,13 @@ DTSTART:20260922T230500Z
 SUMMARY:C: Momentums - 2 c. CocoCrazys - 6
 UID:a57d48aa9ada53192e1fddd8dae24c03
 URL:http://www.procosom.com/feuille-pointage.php?match=8067
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261218T002500Z
+SUMMARY:Séries: C: CocoCrazys c. Gros Matous
+UID:8f83a94f1653581f92a06ca326509281
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8151

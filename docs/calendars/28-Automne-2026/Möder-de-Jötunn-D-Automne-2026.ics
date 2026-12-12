@@ -92,11 +92,13 @@ UID:7554e7fba1b7b813788425db017b1e81
 URL:http://www.procosom.com/feuille-pointage.php?match=8040
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8313
 DURATION:PT1H
 LOCATION:CVM-Pal
 DTSTART:20261211T022500Z
-SUMMARY:Séries: D: Möder de Jötunn c. Top Shotta 2.0
+SUMMARY:Séries: D: Möder de Jötunn - 5 c. Top Shotta 2.0 - 7
 UID:db39f24c0e1b4c5a87f9325b2e04d996
+URL:http://www.procosom.com/feuille-pointage.php?match=8313
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8134
