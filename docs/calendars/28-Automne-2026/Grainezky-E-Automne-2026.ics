@@ -20,13 +20,6 @@ UID:ae3b3eddfe3fd2f84a98e285c57acb1b
 URL:http://www.procosom.com/feuille-pointage.php?match=8299
 END:VEVENT
 BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Quad-#1
-DTSTART:20261216T012500Z
-SUMMARY:Séries: E: Grainezky c. Black Mad Squirrels
-UID:ff5b6226a8884f228e2eced5824cd28c
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8175
 DURATION:PT1H
 LOCATION:CVM-Pal
@@ -119,9 +112,16 @@ END:VEVENT
 BEGIN:VEVENT
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
+DTSTART:20261216T012500Z
+SUMMARY:Séries: E: Grainezky c. Black Mad Squirrels
+UID:d71cc55f3f3c923e1aff9219dd7dcfd9
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
 DTSTART:20261216T032500Z
 SUMMARY:Séries: E: Grainezky c. Black Mad Squirrels
-UID:8f5d5a94efb141aa01d102320172b4f8
+UID:343a42329eb06b4156f0de9419e57232
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8218

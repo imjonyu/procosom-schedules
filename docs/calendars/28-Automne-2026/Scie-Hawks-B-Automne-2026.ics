@@ -2,13 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Quad-#1
-DTSTART:20261217T032500Z
-SUMMARY:Séries: B: Golden Kales HC c. Scie-Hawks
-UID:c861b0ecbf68caefb8da05640ddb51f6
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8303
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -25,13 +18,6 @@ DTSTART:20261016T012500Z
 SUMMARY:B: Scie-Hawks - 8 c. TDC Sélections - 10
 UID:35695dcd75d46d202885b522dec00708
 URL:http://www.procosom.com/feuille-pointage.php?match=8149
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Quad-#1
-DTSTART:20261217T012500Z
-SUMMARY:Séries: B: Golden Kales HC c. Scie-Hawks
-UID:f59f1e6ada11397ee90e6ed3d1f9c20c
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8053
@@ -70,6 +56,13 @@ UID:b7075329bb150e1c257e1bcae8f726c7
 URL:http://www.procosom.com/feuille-pointage.php?match=8092
 END:VEVENT
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261217T012500Z
+SUMMARY:Séries: B: Golden Kales HC c. Scie-Hawks
+UID:afa927245bfd136cf366de2a591d018f
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8167
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -95,6 +88,13 @@ DTSTART:20260911T022500Z
 SUMMARY:B: Scie-Hawks - 5 c. Golden Kales HC - 1
 UID:42e84d82d6f021a50c7d752467f983a3
 URL:http://www.procosom.com/feuille-pointage.php?match=8044
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261217T032500Z
+SUMMARY:Séries: B: Golden Kales HC c. Scie-Hawks
+UID:1809add89bc51fe8bf3df33321310b6c
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8018

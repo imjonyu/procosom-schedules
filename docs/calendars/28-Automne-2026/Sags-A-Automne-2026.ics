@@ -2,6 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261217T002500Z
+SUMMARY:Séries: A: Jeunes Professionnels c. Sags
+UID:32bdf244af5e545ad03f97e589a907fa
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8161
 DURATION:PT1H
 LOCATION:CVM-Quad-#3
@@ -9,6 +16,13 @@ DTSTART:20261022T002500Z
 SUMMARY:A: Barking Dogs - 3 c. Sags - 6
 UID:678c739c1c2037d050091f8568dd9ca8
 URL:http://www.procosom.com/feuille-pointage.php?match=8161
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261217T022500Z
+SUMMARY:Séries: A: Jeunes Professionnels c. Sags
+UID:d052bb9c17d8e4612c4479a150c8f4ce
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8033
@@ -101,13 +115,6 @@ UID:1ba46ed3f5b1e8b456822c6c6acc8d6d
 URL:http://www.procosom.com/feuille-pointage.php?match=8182
 END:VEVENT
 BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Quad-#1
-DTSTART:20261217T002500Z
-SUMMARY:Séries: A: Jeunes Professionnels c. Sags
-UID:e9050e921c78183fb9f487ae968bf036
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=7985
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -124,13 +131,6 @@ DTSTART:20261125T002500Z
 SUMMARY:A: Mouettes - 7 c. Sags - 6
 UID:44d9e60843736d17dd1bf74b6ff977dd
 URL:http://www.procosom.com/feuille-pointage.php?match=8256
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Quad-#1
-DTSTART:20261217T022500Z
-SUMMARY:Séries: A: Jeunes Professionnels c. Sags
-UID:55257217713ad1c6ff42e8e9ad797e85
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8203

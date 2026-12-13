@@ -2,6 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261217T002500Z
+SUMMARY:Séries: A: Jeunes Professionnels c. Sags
+UID:32bdf244af5e545ad03f97e589a907fa
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8302
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
@@ -9,6 +16,13 @@ DTSTART:20261210T002500Z
 SUMMARY:Séries: A: Golden Kales - 3 c. Jeunes Professionnels - 7
 UID:152a4aa9ed9fda69907bea978798db09
 URL:http://www.procosom.com/feuille-pointage.php?match=8302
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT1H
+LOCATION:CVM-Quad-#1
+DTSTART:20261217T022500Z
+SUMMARY:Séries: A: Jeunes Professionnels c. Sags
+UID:d052bb9c17d8e4612c4479a150c8f4ce
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8145
@@ -63,13 +77,6 @@ DTSTART:20261127T002500Z
 SUMMARY:A: Jeunes Professionnels - 10 c. Chums de Palettes - 4
 UID:02754e9000db0dda0f8ed257f6fb13fa
 URL:http://www.procosom.com/feuille-pointage.php?match=8268
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Quad-#1
-DTSTART:20261217T002500Z
-SUMMARY:Séries: A: Jeunes Professionnels c. Sags
-UID:e9050e921c78183fb9f487ae968bf036
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8309
@@ -142,12 +149,5 @@ DTSTART:20260826T232500Z
 SUMMARY:A: Jeunes Professionnels - 2 c. Mighty Ducks - 11
 UID:4dd215a4be6fd11072e4cb507975aad2
 URL:http://www.procosom.com/feuille-pointage.php?match=7992
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT1H
-LOCATION:CVM-Quad-#1
-DTSTART:20261217T022500Z
-SUMMARY:Séries: A: Jeunes Professionnels c. Sags
-UID:55257217713ad1c6ff42e8e9ad797e85
 END:VEVENT
 END:VCALENDAR
