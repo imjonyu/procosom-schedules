@@ -92,11 +92,13 @@ UID:e901077aab2f3195dceb9998367d0783
 URL:http://www.procosom.com/feuille-pointage.php?match=8125
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8323
 DURATION:PT1H
 LOCATION:CVM-Quad-#1
 DTSTART:20261218T002500Z
-SUMMARY:Séries: C: CocoCrazys c. Gros Matous
+SUMMARY:Séries: C: CocoCrazys - 10 c. Gros Matous - 2
 UID:609e45726f044df6096e12353cd28166
+URL:http://www.procosom.com/feuille-pointage.php?match=8323
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:http://www.procosom.com/feuille-pointage.php?match=8031
